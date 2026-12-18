@@ -1,4 +1,4 @@
-# Sadik Jemal: Portfolio (React + Vite)
+# Salih mohammed: Portfolio (React + Vite)
 
 ## Run
     npm install
